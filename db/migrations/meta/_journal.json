@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1761321019659,
+      "tag": "0000_crazy_toro",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1761828192395,
+      "tag": "0001_dashing_cloak",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1761828421421,
+      "tag": "0002_abnormal_nocturne",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1761828615340,
+      "tag": "0003_dry_sentinel",
+      "breakpoints": true
+    }
+  ]
+}

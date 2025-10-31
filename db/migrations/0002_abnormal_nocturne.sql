@@ -1,0 +1,2 @@
+ALTER TABLE "todos" ADD COLUMN "authorId" serial NOT NULL;--> statement-breakpoint
+ALTER TABLE "todos" ADD CONSTRAINT "todos_authorId_users_id_fk" FOREIGN KEY ("authorId") REFERENCES "public"."users"("id") ON DELETE no action ON UPDATE no action;

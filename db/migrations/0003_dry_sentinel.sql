@@ -1,0 +1,1 @@
+ALTER TABLE "todos" ALTER COLUMN "authorId" SET DATA TYPE integer;
